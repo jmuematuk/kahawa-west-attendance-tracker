@@ -1,0 +1,8 @@
+{
+  "name": "Kahawa West Attendance Tracker",
+  "description": "Shift clock-in and attendance tracker for Kahawa West Supermarket featuring employee checkout counters status, policy compliance auditing, manager workspaces, and printable operational analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
